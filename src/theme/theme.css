@@ -1,0 +1,72 @@
+/* Semantic tokens — values derive from src/theme/palette.js */
+
+html[data-theme="light"] {
+  --color-page: #f5f8f6;
+  --color-surface: #ffffff;
+  /* Opaque sidebar so drawer/menu text never blends with page content behind it */
+  --color-sidebar: #edf3ef;
+  --color-sidebar-border: #cfe0d6;
+  --color-text: #123927;
+  --color-text-muted: rgba(97, 62, 12, 0.82);
+  --color-border: rgba(158, 203, 178, 0.75);
+  --color-border-soft: rgba(158, 203, 178, 0.45);
+  --color-accent: #356f54;
+  --color-accent-contrast: #ffffff;
+  --color-accent-soft: rgba(53, 111, 84, 0.14);
+  --color-accent-ghost: rgba(53, 111, 84, 0.08);
+  --color-hero-tint: linear-gradient(135deg, rgba(158, 203, 178, 0.45) 0%, rgba(244, 227, 135, 0.25) 100%);
+  --color-hero-solid: rgba(158, 203, 178, 0.35);
+  --color-warn-bg: rgba(248, 210, 51, 0.32);
+  --color-warn-border: rgba(242, 184, 63, 0.55);
+  --color-info-bg: rgba(158, 203, 178, 0.28);
+  --color-negative: #b83232;
+  --color-positive: #356f54;
+  --color-summary-strip: linear-gradient(180deg, rgba(158, 203, 178, 0.22) 0%, rgba(255, 255, 255, 0.9) 100%);
+  --shadow-fab: rgba(18, 57, 39, 0.28);
+  --shadow-dropdown: rgba(18, 57, 39, 0.12);
+  --header-hover: rgba(244, 227, 135, 0.45);
+  --backdrop: rgba(18, 57, 39, 0.52);
+  --color-link: #2a6d9e;
+  --color-link-hover: #1e5680;
+}
+
+html[data-theme="dark"] {
+  --color-page: #0a1411;
+  --color-surface: #132620;
+  --color-sidebar: #0d1c17;
+  --color-sidebar-border: rgba(158, 203, 178, 0.12);
+  --color-text: #e8f1ec;
+  --color-text-muted: rgba(158, 203, 178, 0.78);
+  --color-border: rgba(158, 203, 178, 0.22);
+  --color-border-soft: rgba(158, 203, 178, 0.14);
+  --color-accent: #9ecbb2;
+  --color-accent-contrast: #0a1411;
+  --color-accent-soft: rgba(158, 203, 178, 0.14);
+  --color-accent-ghost: rgba(158, 203, 178, 0.08);
+  --color-hero-tint: linear-gradient(135deg, rgba(53, 111, 84, 0.55) 0%, rgba(18, 57, 39, 0.9) 100%);
+  --color-hero-solid: rgba(53, 111, 84, 0.35);
+  --color-warn-bg: rgba(162, 94, 16, 0.28);
+  --color-warn-border: rgba(242, 184, 63, 0.35);
+  --color-info-bg: rgba(53, 111, 84, 0.35);
+  --color-negative: #f08080;
+  --color-positive: #9ecbb2;
+  --color-summary-strip: linear-gradient(180deg, rgba(53, 111, 84, 0.35) 0%, rgba(19, 38, 32, 0.95) 100%);
+  --shadow-fab: rgba(0, 0, 0, 0.45);
+  --shadow-dropdown: rgba(0, 0, 0, 0.35);
+  --header-hover: rgba(158, 203, 178, 0.12);
+  --backdrop: rgba(0, 0, 0, 0.55);
+  --color-link: #8ecfff;
+  --color-link-hover: #b8e0ff;
+}
+
+html[data-theme="light"] .btn-outline-on-surface {
+  background: var(--color-surface);
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+}
+
+html[data-theme="dark"] .btn-outline-on-surface {
+  background: transparent;
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+}
